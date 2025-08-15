@@ -1,0 +1,49 @@
+@font-face{
+
+	font-family: 'Blacksword';
+	src: url("../fonts/Blacksword.otf");
+
+}
+
+
+.fontes{
+
+	font-family: 'Blacksword';
+
+}
+
+
+.desca-s1{
+
+	margin-top: 170px;
+
+}
+
+.sidespace{
+
+	margin-left: 20px;
+
+
+}
+
+.sidespace2{
+
+margin-left: -40px;
+
+
+}
+
+.leftalign {
+
+
+margin-left: -37px;
+
+}
+
+.leftalign2{
+
+margin-right: -60px;
+
+}
+
+

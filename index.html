@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>Victória - Mármores e Granitos</title>
+      <link href="css/font.css" rel="stylesheet" type="text/css"/>
+      <link type="text/css" rel="stylesheet" href="css/materialize.min.css"  media="screen,projection"/>
+      <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+      <meta charset="utf-8"/>
+      <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+      <script type="text/javascript" src="js/jquery-3.2.1.js"></script>
+      <script type="text/javascript" src="js/materialize.js"></script>
+   </head>
+   <script type="text/javascript">
+      $(document).ready(function(){
+      $('.scrollspy').scrollSpy();
+      });
+      
+      $(document).ready(function(){
+        $('.slider').slider({height: 600});
+      
+      });
+      
+      
+      $(document).ready(function(){
+      var options = [
+        // STAGGERED LIST TRANSITION
+        {selector: '#staggered-test', offset: 100, callback: function(el) {
+          Materialize.showStaggeredList($(el));
+        } },
+        // FADE IN ANY IMAGES IN THE STAGGERED LIST       
+        {selector: '#staggered-test', offset: 100, callback: function(el) {
+          Materialize.fadeInImage($(el));
+        } }
+      ];
+      Materialize.scrollFire(options);
+      });
+      
+      $(document).ready(function(){
+        $('.carousel').carousel({width:700});
+      
+          
+      });
+      
+   </script>
+   <body>
+      <nav class="transparent" style="height: 80px;">
+         <div class="nav-wrapper">
+            <ul id="nav-mobile" class="left hide-on-med-and-down" style="margin-left: 340px;margin-top: 9px">
+               <li><a href="index.html" class="black-text">I N Í C I O</a></li>
+               <li><a href="#live" class="black-text">Q U E M &nbsp; S O M O S</a></li>
+            </ul>
+            <a href="index.html" class="brand-logo center fontes">
+            <img src="./images/v.png" width="75" height="75" style="margin-top: 5px">
+            </a>
+            <ul id="nav-mobile" class="right hide-on-med-and-down " style="margin-right: 280px;margin-top: 9px">
+               <li>
+                  <a href="#produtos" class="black-text">P R O D U T O S</a>
+               </li>
+               <li>
+                  <a href="#faleconosco" class="black-text">F A L E &nbsp; C O N O S C O </a>
+               </li>
+            </ul>
+         </div>
+         <br>
+      </nav>
+      <!-- Slider -->
+      <div class="slider">
+         <ul class="slides">
+            <li>
+               <img src="gallery/wallpapers.jpg" class="responsive-img">
+               <div class="caption left-align ">
+                  <br><br><br>
+                  <h1 class=" fontes light black-text text-lighten-3 sidespace">Qualidade <br> Sem Igual</h1>
+                  <h4 class="light black-text text-lighten-3 leftalign">SEM PAGAR<wbr/> MAIS POR ISSO</h4>
+               </div>
+            </li>
+            <li>
+               <img src="gallery/wallpapers.jpg"> 
+               <div class="caption left-align">
+                  <br><br><br>
+                  <h1 class=" fontes light black-text text-lighten-3 sidespace2"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Orçamento <br> Sem Compromisso</h1>
+                  <h4 class="light black-text text-lighten-3 ">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SEM PEGADINHAS </h4>
+               </div>
+            </li>
+            <li>
+               <img src="gallery/wallpapers.jpg"> 
+               <div class="caption center-align">
+                  <h5 class="light grey-text text-lighten-3 black" ></h5>
+               </div>
+            </li>
+         </ul>
+      </div>
+      <!-- Fim -->  
+      <br><br>
+      <div class="container"  id="live" class="section scrollspy active">
+         <h3 class="header light black-text scrollspy" id="live"> Q U E M &nbsp; S O M O S</h3>
+         <p class="header flow-text">A Victória - Mármores e Granitos - É Uma loja que trabalha com construção de pias,mesas,escadas,balcões,etc; Utilizando peças de Mármores,Granitos e Vidros com Qualidade excepcional.</p>
+         <!--  iiii -->
+         <ul id="staggered-test" style="opacity: 0">
+            <div class="row">
+               <li>
+                  <div class="col s12 m4" >
+                     <div class="icon-block">
+                        <h2 class="center light-blue-text"><i class="large material-icons">check</i></h2>
+                        <h5 class="center" >Qualidade que Surpreende</h5>
+                        <p class="light" ><br>Nossa satisfação é servir aos nossos clientes o que há de melhor; 
+                           sempre com a garantia “Victória de Ser” que oferecemos. Simples e sem segredos.
+                        </p>
+                     </div>
+                  </div>
+               </li>
+               <li>
+                  <div class="col s12 m4">
+                     <div class="icon-block">
+                        <h2 class="center light-blue-text"><i class="large material-icons">public</i></h2>
+                        <h5 class="center">Sempre Antenada com as Novidades</h5>
+                        <p class="light">Visando inovar em seus projetos no dia-a-dia, A Victória – Mármores e Granitos está sempre se atualizando com as novas tendências do mercado, para que cada projeto finalizado tenha sua marca única – sofisticada – criativa.</p>
+                     </div>
+                  </div>
+               </li>
+               <li>
+                  <div class="col s12 m4">
+                     <div class="icon-block">
+                        <h2 class="center light-blue-text"><i class="large material-icons">group</i></h2>
+                        <h5 class="center">Orçamento sem Compromisso</h5>
+                        <p class="light">Sem pegadinhas! Você pode solicitar seu orçamento e iremos entrar em contato o mais breve possível. Iremos tirar todas as suas dúvidas, orientar em seus projetos e sem dúvida alguma, ajudar a realiza-los. Conte conosco.</p>
+                     </div>
+                  </div>
+               </li>
+            </div>
+         </ul>
+         <br><br>
+         <h3 class="header light black-text scrollspy" id="produtos"> P R O D U T O S</h3>
+         <div class="carousel">
+            <a class="carousel-item" href="#one!">
+               <img src="gallery/img1.jpeg">
+               <p class="flow-text">Portas de vidro para balcões de pia</p>
+            </a>
+            <a class="carousel-item" href="#two!">
+               <img src="gallery/img2.jpeg">
+               <p class="flow-text">Caixa acústica de vidro para banheiros</p>
+            </a>
+            <a class="carousel-item" href="#three!">
+               <img src="gallery/img4.jpeg">
+               <p class="flow-text">Escada de Mármore</p>
+            </a>
+            <a class="carousel-item" href="#four!">
+               <img src="gallery/img5.jpeg">
+               <p class="flow-text">Mesa de Granito</p>
+            </a>
+            <a class="carousel-item" href="#five!">
+               <img src="gallery/img6.jpeg">
+               <p class="flow-text">Mesa Grande de Granito</p>
+            </a>
+            <a class="carousel-item" href="#six!">
+               <img src="gallery/img7.jpeg">
+               <p class="flow-text">Mesa de Mármore</p>
+            </a>
+            <a class="carousel-item" href="#seven!">
+               <img src="gallery/img8.jpeg">
+               <p class="flow-text">Pia de Mármore com Portas de vidro</p>
+            </a>
+            <a class="carousel-item" href="#eight!">
+               <img src="gallery/img11.jpeg">
+               <p class="flow-text">Pia Com balcão de Mármore</p>
+            </a>
+            <a class="carousel-item" href="#nine!">
+               <img src="gallery/img12.jpeg">
+               <p class="flow-text">Pia Simples de Granito</p>
+            </a>
+            <a class="carousel-item" href="#ten!">
+               <img src="gallery/img13.jpeg">
+               <p class="flow-text">Pia...</p>
+            </a>
+            <a class="carousel-item" href="#eleven!">
+               <img src="gallery/img14.jpeg">
+               <p class="flow-text">Balcões para cozinha</p>
+            </a>
+            <a class="carousel-item" href="#twelve!">
+               <img src="gallery/img15.jpeg">
+               <p class="flow-text">Balcão Grande para cozinha</p>
+            </a>
+         </div>
+         <p class="header flow-text black-text brixton">E Muito Mais...</p>
+         <h3 class="header light black-text scrollspy" id="faleconosco"> F A L E &nbsp; C O N O S C O</h3>
+         <p class="header flow-text black-text"> Se você deseja solicitar algum serviço, orçamento ou tirar dúvidas; envie-nos uma mensagem, preenchendo este formulário. Entraremos em contato o mais breve possível.
+         <div class="row" >
+            <form class="col s12" id="contato" action="php/contato.php" method="post">
+               <div class="row">
+                  <div class="input-field col s8">
+                     <i class="material-icons prefix">account_circle</i>
+                     <input id="icon_prefix" type="text" class="validate">
+                     <label for="icon_prefix">Nome Completo</label>
+                  </div>
+                  <div class="input-field col s8">
+                     <i class="material-icons prefix">phone</i>
+                     <input id="icon_telephone" type="tel" class="validate">
+                     <label for="icon_telephone">Número de Telefone(Ou Celular)</label>
+                  </div>
+                  <div class="input-field col s8">
+                     <i class="material-icons prefix">email</i>
+                     <input id="icon_telephone" type="tel" class="validate">
+                     <label for="icon_telephone">Seu Email</label>
+                  </div>
+                  <div class="input-field col s8">
+                     <i class="material-icons prefix">message</i>
+                     <textarea class="materialize-textarea"></textarea>
+                     <label for="icon_telephone">Mensagem</label>
+                  </div>
+               </div>
+               <button class="btn waves-effect waves-light" type="submit" name="action">Enviar
+               <i class="material-icons right">send</i>
+               </button>
+            </form>
+         </div>
+      </div>
+      </div>
+      <br><br>
+      <footer class="page-footer grey lighten-2">
+         <div class="container">
+         <div class="row">
+            <div class="col l6 s12">
+               <h5 class="black-text">I N F O R M A Ç Õ E S &nbsp; A D I C I O N A I S</h5>
+               <p class="black-text text-lighten-4 brixton">Victória - Mármores e Granitos - CNPJ: 00000232030/032<br>
+                  End: Rua São Luis 17a, 40 Horas(Coqueiro) - Ananindeua - PA<br> Contatos: (91) 98046 - 3306 / 
+                  (91) 98052 - 8847.
+               </p>
+            </div>
+            <div class="col l4 offset-l2 s12">
+               <h5 class="black-text">S I G A - N O S &nbsp;&nbsp; E M  </h5>
+               <div class="valign-wrapper">
+                  <div class="row-center">
+                     <a class="btn-floating btn-large waves-effect waves-purple indigo darken-4" 
+                        href="https://web.facebook.com/vmarmores"><img src="images/facebook.png" width="30" height="30" style="margin-top: 13px" /></a>
+                     <a class="btn-floating btn-large waves-effect waves-purple blue lighten-2"><img src="images/twitter.png" width="30" height="30" style="margin-top: 13px" /></a>
+                     <a class="btn-floating btn-large waves-effect waves-purple white"><img src="images/instagram.png" width="40" height="40" style="margin-top: 8px" /></a>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="footer-copyright grey lighten-2">
+            <div class="container black-text">
+               © 2017 All Reserved Rights. 
+               <a class="black-text text-lighten-4 right" >Created By Josias Félix - IT Solutions</a>
+            </div>
+         </div>
+      </footer>
+   </body>
+</html>
